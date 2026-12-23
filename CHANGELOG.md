@@ -1,5 +1,9 @@
 # 更新日志
 
+## 未发布
+
+- menu.sh 的规则分流：固定的 sing-box 从 1.14.2 换成 1.14.11（只有修复，配置格式不变），各种规则和出口生成的配置都通过 `sing-box check`。
+
 ## v5.0（2026-10-07）
 
 ss-2022.sh 2.0 → 3.0，block-mainland.sh 1.1 → 2.0；menu.sh、shadowtls.sh 换成 jinqians/snell 的同名脚本（4.6）
